@@ -13,12 +13,12 @@
     "acceptResourcePacks": true
   },
   "minecraft": {
-    "version": "1.21.4",
+    "version": "26.3",
     "loader": "fabric",
-    "loaderVersion": "",
+    "loaderVersion": "0.20.1",
     "minMemoryMb": 2048,
     "maxMemoryMb": 4096,
-    "javaMajor": 21
+    "javaMajor": 25
   },
   "microsoft": {
     "clientId": "b6fceb2d-e91d-424e-a3ca-2441fb165ab0"

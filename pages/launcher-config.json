@@ -11,12 +11,12 @@
     "acceptResourcePacks": true
   },
   "minecraft": {
-    "version": "1.21.4",
+    "version": "26.3",
     "loader": "fabric",
-    "loaderVersion": "",
+    "loaderVersion": "0.20.1",
     "minMemoryMb": 2048,
     "maxMemoryMb": 4096,
-    "javaMajor": 21
+    "javaMajor": 25
   },
   "distribution": {
     "manifestUrl": "https://MrKJK.github.io/BongLauncher/files/manifest.json",

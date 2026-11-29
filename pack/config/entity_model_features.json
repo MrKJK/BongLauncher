@@ -29,7 +29,10 @@
   "enforceOptiFineAnimSyntaxLimits": true,
   "allowOptifineFallbackProperties": true,
   "showReloadErrorToast": true,
+  "armorCopiesAnimationsHack": false,
   "exportRotations": false,
   "asmMaths": true,
-  "logASM": false
+  "logASM": false,
+  "sulfurCubeBlockAnimatesByDefault": true,
+  "parrotShoulderPositionAnimatesByDefault": true
 }

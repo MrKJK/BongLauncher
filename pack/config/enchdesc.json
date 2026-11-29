@@ -42,6 +42,11 @@
       "color": "dark_gray"
     }
   },
+  "display_activate_text": {
+    "//": "Should the activate text be displayed?",
+    "//default": true,
+    "value": true
+  },
   "prefix": {
     "//": [
       "Text that will be added to the start of each description. This can be used to   ",
