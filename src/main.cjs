@@ -1193,7 +1193,7 @@ async function installGameWithDispatcher(javaPath, dispatcher) {
   if (loader === "fabric") {
     const loaders = await retryOperation(
       "Fabric Loader 정보 확인",
-      () => installer.getLoaderArtifactListFor(version),
+      () => installer.getLoaderArtifactListFor(version, { fetch: downloadOptions.fetch }),
       76
     );
     const selected = config.minecraft.loaderVersion
@@ -1202,7 +1202,12 @@ async function installGameWithDispatcher(javaPath, dispatcher) {
     if (!selected) throw new Error(`Minecraft ${version}용 Fabric Loader를 찾지 못했습니다.`);
     launchVersion = await retryOperation(
       `Fabric Loader ${selected.loader.version} 설치`,
-      () => installer.installFabricByLoaderArtifact(selected, minecraft),
+      () => installer.installFabric({
+        minecraftVersion: version,
+        version: selected.loader.version,
+        minecraft,
+        fetch: downloadOptions.fetch
+      }),
       78
     );
   } else if (loader === "forge") {
@@ -1418,7 +1423,10 @@ async function launchGame() {
     const expectedProfile = installed
       && installed.minecraftVersion === config.minecraft.version
       && installed.loader === config.minecraft.loader.toLowerCase()
-      && installed.loaderVersion === config.minecraft.loaderVersion;
+      && installed.loaderVersion === config.minecraft.loaderVersion
+      && (installed.loader !== "fabric"
+        || (typeof installed.launchVersion === "string"
+          && installed.launchVersion.startsWith(`${config.minecraft.version}-fabric`)));
     const launchVersion = expectedProfile ? installed.launchVersion : await installGame(javaPath);
     const resolvedVersion = await ensureLaunchDependencies(launchVersion);
     sendProgress("서버 리소스팩 설정을 확인하고 있습니다.", 88);
