@@ -8,5 +8,3 @@ build/icon.iconset/
 .DS_Store
 .env
 account.bin
-# This large mod is pinned in pack-external.json for clean checkouts.
-/pack/mods/Cobblemon-neoforge-1.8.4+1.21.1.jar

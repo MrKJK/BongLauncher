@@ -42,16 +42,13 @@
       "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7/**",
       "config/sodium-fingerprint.json"
     ],
-    "packId": "bong-neoforge-1.21.1"
+    "packId": "bong-neoforge-1.21.1-base"
   },
   "gameOptions": {
     "applyMode": "once",
     "lang": "ko_kr",
     "resourcePacks": [
-      "vanilla",
-      "fabric",
-      "mod_resources",
-      "mod/cobblemonraiddens:msdadvancements"
+      "vanilla"
     ],
     "incompatibleResourcePacks": [],
     "keyBindings": {}

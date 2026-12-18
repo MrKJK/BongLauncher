@@ -1,14 +1,14 @@
 # 봉봉리 전용 Minecraft 런처
 
 현재 기본 구성은 Minecraft 1.21.1, NeoForge 21.1.268, Java 21입니다.
-PrismLauncher의 `1.21.1(4)` 인스턴스에 맞춰 모드와 설정을 구성했습니다.
-리소스팩 목록의 `fabric`은 Connector와 Forgified Fabric API를 쓰는 이 인스턴스에서
-활성화된 내장 리소스팩입니다.
+기본 설치에는 추가 모드가 없습니다. 모드를 추가할 때는 필요한 의존 모드까지
+함께 `pack/mods`에 넣습니다. 설치된 게임의 `mods`에만 넣으면 엄격 모드에서
+다음 동기화 때 삭제됩니다.
 
 개발 실행과 빌드 전에 `npm run pack:prepare`가 자동으로 `out/pack-manifest.json`을
-생성합니다. 설치본에는 이 목록과 `pack` 폴더가 포함됩니다. Git에서 제외한 대용량
-Cobblemon JAR은 `pack-external.json`의 URL과 SHA-256으로 관리합니다. 로컬에
-JAR이 있으면 빌드 시 검증해 포함하고, 없으면 게임 설치 시 해당 URL에서 받습니다.
+생성합니다. 설치본에는 이 목록과 `pack` 폴더가 포함됩니다. `pack-external.json`은
+외부 다운로드 목록입니다. 여기에 등록한 모드는 로컬 JAR이 없어도 설치되므로
+모드를 제거할 때는 해당 항목도 지워야 합니다. 기본값은 빈 배열입니다.
 
 로컬 설정과 Pages 설정의 `distribution.packId`가 같아야 원격 설정을 적용합니다.
 다른 팩의 원격 설정이나 캐시가 남아 있으면 내장 팩을 사용합니다. 호환되지 않는
