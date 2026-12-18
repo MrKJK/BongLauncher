@@ -1,3 +1,0 @@
-# RPG 서버 화면 설정
-dark=false
-bgm=0
