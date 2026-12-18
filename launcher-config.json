@@ -13,12 +13,12 @@
     "acceptResourcePacks": true
   },
   "minecraft": {
-    "version": "26.3",
-    "loader": "fabric",
-    "loaderVersion": "0.20.1",
-    "minMemoryMb": 2048,
-    "maxMemoryMb": 4096,
-    "javaMajor": 25
+    "version": "1.21.1",
+    "loader": "neoforge",
+    "loaderVersion": "21.1.268",
+    "minMemoryMb": 4000,
+    "maxMemoryMb": 8000,
+    "javaMajor": 21
   },
   "microsoft": {
     "clientId": "b6fceb2d-e91d-424e-a3ca-2441fb165ab0"
@@ -34,7 +34,8 @@
     ],
     "onceFiles": [
       "options.txt",
-      "servers.dat"
+      "servers.dat",
+      "config/iris.properties"
     ],
     "ignoredFiles": [
       "options.txt",
@@ -46,8 +47,13 @@
       "logs/**",
       "crash-reports/**",
       "screenshots/**",
-      "saves/**"
-    ]
+      "saves/**",
+      "mods/mcef-cache/**",
+      "mods/mcef-libraries/**",
+      "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7/**",
+      "config/sodium-fingerprint.json"
+    ],
+    "packId": "bong-neoforge-1.21.1"
   },
   "updates": {
     "enabled": true,
@@ -63,21 +69,10 @@
     "resourcePacks": [
       "vanilla",
       "fabric",
-      "continuity:glass_pane_culling_fix",
-      "continuity:default",
-      "file/봉봉리_애니메이션2.zip",
-      "file/봉봉리_애니메이션1.zip",
-      "file/봉봉리_3D.zip",
-      "file/[셰이더 유저 추천]봉봉리_하늘.zip"
+      "mod_resources",
+      "mod/cobblemonraiddens:msdadvancements"
     ],
-    "incompatibleResourcePacks": [
-      "enchdesc",
-      "entity_model_features",
-      "entity_texture_features",
-      "koreanpatch",
-      "modernfix",
-      "yet_another_config_lib_v3"
-    ],
+    "incompatibleResourcePacks": [],
     "keyBindings": {}
   },
   "security": {

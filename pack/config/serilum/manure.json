@@ -1,0 +1,27 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Manure -> Config",
+	"Enable Manure": {
+		"//": "Whether Manure is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"manureDropDelayTicks": {
+		"//": "How long the delay in ticks is in between loaded animals dropping manure. 20 ticks = 1 second. By default twice a day, every 12000 ticks. min: 1, max: 10,000,000",
+		"value": 12000
+	},
+	"randomizeDropTimingPerAnimal": {
+		"//": "Whether each animal drops manure at its own random moment, on average once per delay, instead of all at once.",
+		"value": true
+	},
+	"minimumTicksBetweenDrops": {
+		"//": "With randomized drop timing, the minimum amount of ticks between two drops of the same animal. min: 0, max: 10,000,000",
+		"value": 6000
+	},
+	"onlyDropManureAfterEating": {
+		"//": "Whether an animal only drops manure when it has eaten since its last drop, by being fed or a sheep eating grass.",
+		"value": false
+	},
+	"animalBlacklist": {
+		"//": "A comma separated list of animal ids that never drop manure. Use * as a wildcard.",
+		"value": "minecraft:axolotl,minecraft:bee,minecraft:frog"
+	}
+}

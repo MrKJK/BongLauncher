@@ -429,13 +429,19 @@ async function loadRuntimeConfig() {
   if (!url) return local;
   try {
     const remote = await fetchWithTimeout(url);
+    if (local.distribution.packId && remote?.distribution?.packId !== local.distribution.packId) {
+      appendLauncherLog("INFO", "Using bundled pack because the remote pack ID differs");
+      return local;
+    }
     await writeJson(paths.remoteConfig, remote);
     return applyRemoteConfig(local, remote);
   } catch (error) {
     appendLauncherLog("WARN", "Remote config unavailable", error);
     try {
       const cached = await readJson(paths.remoteConfig);
-      if (cached) return applyRemoteConfig(local, cached);
+      if (cached && (!local.distribution.packId || cached.distribution?.packId === local.distribution.packId)) {
+        return applyRemoteConfig(local, cached);
+      }
     } catch (cacheError) {
       appendLauncherLog("WARN", "Corrupted cached config was removed", cacheError);
       await fsp.rm(paths.remoteConfig, { force: true }).catch(() => {});
@@ -850,7 +856,7 @@ function normalizeRelative(value) {
 
 function wildcardToRegExp(pattern) {
   const escaped = pattern.replace(/[.+^${}()|[\]\\]/g, "\\$&");
-  return new RegExp(`^${escaped.replaceAll("**", ".*").replaceAll("*", "[^/]*")}$`, "i");
+  return new RegExp(`^${escaped.replace(/\*\*|\*/g, token => token === "**" ? ".*" : "[^/]*")}$`, "i");
 }
 
 function isIgnored(relative) {
@@ -894,13 +900,20 @@ async function walkFiles(directory, root = directory) {
 
 async function getManifest(forceRemote = false) {
   if (!forceRemote && currentManifest) return currentManifest;
-  const url = config.distribution.manifestUrl;
-  if (!url || url.includes("example.com")) {
-    currentManifest = await readJson(paths.manifest, { version: "local", files: [] });
-    return currentManifest;
+  const { manifestUrl: url, packId } = config.distribution;
+  let manifest;
+  if (url && !url.includes("example.com")) {
+    manifest = await fetchJson(url, { cache: "no-store" });
+  } else if (packId) {
+    const root = app.isPackaged ? process.resourcesPath : path.join(__dirname, "..", "out");
+    manifest = await readJson(path.join(root, "pack-manifest.json"));
+  } else {
+    manifest = await readJson(paths.manifest);
   }
-  currentManifest = await fetchJson(url, { cache: "no-store" });
-  if (!Array.isArray(currentManifest.files)) throw new Error("배포 manifest.json의 files 배열이 없습니다.");
+  if (!Array.isArray(manifest?.files) || (packId && (manifest.packId !== packId || !manifest.files.length))) {
+    throw new Error("배포 파일 목록이 없거나 현재 모드팩과 일치하지 않습니다.");
+  }
+  currentManifest = manifest;
   await writeJson(paths.manifest, currentManifest);
   return currentManifest;
 }
@@ -983,9 +996,20 @@ async function downloadFile(item, index, total) {
   const destination = path.join(paths.game, relative);
   const temporary = `${destination}.download`;
   sendProgress("서버 파일을 설치하고 있습니다.", 20 + Math.round((index / total) * 45), relative);
-  const response = await fetch(item.url);
-  if (!response.ok) throw new Error(`${relative} 다운로드 실패: HTTP ${response.status}`);
-  const bytes = Buffer.from(await response.arrayBuffer());
+  let bytes;
+  if (config.distribution.packId && !config.distribution.manifestUrl) {
+    const local = path.join(path.dirname(configPath()), "pack", relative);
+    try {
+      bytes = await fsp.readFile(local);
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+  }
+  if (!bytes) {
+    const response = await fetch(item.url);
+    if (!response.ok) throw new Error(`${relative} 다운로드 실패: HTTP ${response.status}`);
+    bytes = Buffer.from(await response.arrayBuffer());
+  }
   if (item.size != null && bytes.length !== item.size) throw new Error(`${relative} 다운로드 크기가 다릅니다.`);
   const digest = crypto.createHash("sha256").update(bytes).digest("hex");
   if (item.sha256 && digest !== item.sha256.toLowerCase()) throw new Error(`${relative} SHA-256 검증 실패`);
@@ -1254,7 +1278,7 @@ async function installGameWithDispatcher(javaPath, dispatcher) {
         "neoforge",
         config.minecraft.loaderVersion,
         minecraft,
-        { java: javaPath }
+        { ...downloadOptions, java: javaPath }
       ),
       78
     );

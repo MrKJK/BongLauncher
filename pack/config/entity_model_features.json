@@ -17,6 +17,7 @@
   "retainDetailOnLowFps": true,
   "retainDetailOnLargerMobs": true,
   "animationFrameSkipDuringIrisShadowPass": true,
+  "sodiumFastVertexWriting": true,
   "preventFirstPersonHandAnimating": false,
   "onlyClientPlayerModel": false,
   "doubleChestAnimFix": true,
@@ -29,10 +30,8 @@
   "enforceOptiFineAnimSyntaxLimits": true,
   "allowOptifineFallbackProperties": true,
   "showReloadErrorToast": true,
-  "armorCopiesAnimationsHack": false,
   "exportRotations": false,
   "asmMaths": true,
   "logASM": false,
-  "sulfurCubeBlockAnimatesByDefault": true,
   "parrotShoulderPositionAnimatesByDefault": true
 }

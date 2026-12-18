@@ -1,6 +1,18 @@
-# ServerCraft 전용 Minecraft 런처
+# 봉봉리 전용 Minecraft 런처
 
-Windows용 Minecraft Java Edition 서버 전용 런처의 기본 구현입니다.
+현재 기본 구성은 Minecraft 1.21.1, NeoForge 21.1.268, Java 21입니다.
+PrismLauncher의 `1.21.1(4)` 인스턴스에 맞춰 모드와 설정을 구성했습니다.
+리소스팩 목록의 `fabric`은 Connector와 Forgified Fabric API를 쓰는 이 인스턴스에서
+활성화된 내장 리소스팩입니다.
+
+개발 실행과 빌드 전에 `npm run pack:prepare`가 자동으로 `out/pack-manifest.json`을
+생성합니다. 설치본에는 이 목록과 `pack` 폴더가 포함됩니다. Git에서 제외한 대용량
+Cobblemon JAR은 `pack-external.json`의 URL과 SHA-256으로 관리합니다. 로컬에
+JAR이 있으면 빌드 시 검증해 포함하고, 없으면 게임 설치 시 해당 URL에서 받습니다.
+
+로컬 설정과 Pages 설정의 `distribution.packId`가 같아야 원격 설정을 적용합니다.
+다른 팩의 원격 설정이나 캐시가 남아 있으면 내장 팩을 사용합니다. 호환되지 않는
+새 팩으로 전환할 때는 두 설정의 ID를 함께 바꾸고 새 설치본을 빌드합니다.
 
 ## 구현된 기능
 
@@ -49,7 +61,7 @@ npm.cmd start
 
 ```json
 {
-  "launcherName": "ServerCraft",
+  "launcherName": "BongLauncher",
   "server": {
     "name": "서버 이름",
     "host": "play.example.com",
@@ -58,11 +70,11 @@ npm.cmd start
     "acceptResourcePacks": true
   },
   "minecraft": {
-    "version": "1.21.5",
-    "loader": "fabric",
-    "loaderVersion": "",
-    "minMemoryMb": 2048,
-    "maxMemoryMb": 4096,
+    "version": "1.21.1",
+    "loader": "neoforge",
+    "loaderVersion": "21.1.268",
+    "minMemoryMb": 4000,
+    "maxMemoryMb": 8000,
     "javaMajor": 21
   }
 }
@@ -123,7 +135,7 @@ npm.cmd run manifest -- pack manifest.json https://cdn.example.com/servercraft/f
 ```
 
 생성된 `manifest.json`과 `pack` 내부 파일을 웹 서버 또는 CDN에 같은 구조로
-업로드합니다. 그다음 `launcher-config.json`의
+업로드합니다. 그다음 `pages/launcher-config.json`의
 `distribution.manifestUrl`을 업로드한 manifest 주소로 변경합니다.
 
 `strictMode`가 `true`이면 `watchDirectories` 안에서 manifest에 없는 파일을
@@ -239,7 +251,7 @@ git push origin v0.2.1
 ### 원격 런처 설정
 
 `pages/launcher-config.json`을 수정해 서버 버전과 로더를 바꿀 수 있습니다.
-런처를 다시 빌드하지 않아도 다음 실행부터 적용됩니다.
+같은 `packId` 안에서 변경한 내용은 런처를 다시 빌드하지 않아도 다음 실행부터 적용됩니다.
 
 원격으로 변경 가능한 항목:
 

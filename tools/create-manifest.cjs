@@ -5,7 +5,9 @@ const crypto = require("crypto");
 
 const source = path.resolve(process.argv[2] || "pack");
 const output = path.resolve(process.argv[3] || "manifest.json");
-const baseUrl = (process.argv[4] || "https://example.com/launcher/files").replace(/\/$/, "");
+const projectPack = source === path.resolve(__dirname, "../pack");
+const deployment = projectPack ? require("../pages/launcher-config.json").distribution : {};
+const baseUrl = (process.argv[4] || deployment.manifestUrl?.replace(/\/manifest\.json$/, "") || "https://example.com/launcher/files").replace(/\/$/, "");
 
 async function walk(directory, root = directory) {
   const result = [];
@@ -30,6 +32,7 @@ async function digest(file) {
 async function main() {
   const files = [];
   for (const file of await walk(source)) {
+    if (file.relative.split("/").some(part => part.startsWith(".")) || file.relative.endsWith(".pw.toml")) continue;
     const stat = await fsp.stat(file.absolute);
     files.push({
       path: file.relative,
@@ -39,11 +42,23 @@ async function main() {
       required: true
     });
   }
+  if (projectPack) {
+    for (const pinned of require("../pack-external.json")) {
+      const local = files.find(item => item.path === pinned.path);
+      if (local && (local.size !== pinned.size || local.sha256 !== pinned.sha256)) {
+        throw new Error(`외부 배포 파일과 로컬 파일이 일치하지 않습니다: ${pinned.path}`);
+      }
+      if (local) Object.assign(local, pinned);
+      else files.push(pinned);
+    }
+  }
   const manifest = {
+    packId: deployment.packId,
     version: new Date().toISOString(),
     generatedAt: new Date().toISOString(),
     files
   };
+  await fsp.mkdir(path.dirname(output), { recursive: true });
   await fsp.writeFile(output, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
   console.log(`${files.length}개 파일의 manifest를 생성했습니다: ${output}`);
 }

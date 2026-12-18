@@ -99,5 +99,6 @@
     "minecraft:copper_lantern"
   ],
   "maxBlockingAngle": 15.0,
-  "maxNormalAngle": 50.0
+  "maxNormalAngle": 50.0,
+  "holdupLockToFP": false
 }

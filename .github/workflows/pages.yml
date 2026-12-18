@@ -7,6 +7,7 @@ on:
     paths:
       - "pages/**"
       - "pack/**"
+      - "pack-external.json"
       - "tools/create-manifest.cjs"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
