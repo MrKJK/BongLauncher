@@ -39,7 +39,8 @@
       "saves/**",
       "mods/mcef-cache/**",
       "mods/mcef-libraries/**",
-      "config/sodium-fingerprint.json"
+      "config/sodium-fingerprint.json",
+      "config/rpgtowns-client.txt"
     ],
     "packId": "bong-neoforge-1.21.1-base"
   },
