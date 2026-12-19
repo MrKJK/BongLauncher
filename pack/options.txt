@@ -151,9 +151,11 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
-key_key.carry.desc:key.keyboard.unknown
+key_key.carry.desc:key.keyboard.grave.accent
 key_supplementaries.keybind.quiver:key.keyboard.p
 key_key.corpse.death_history:key.keyboard.unknown
+key_key.astikorcartsredux.action:key.keyboard.i
+key_key.astikorcartsredux.slow:key.keyboard.unknown
 key_key.cobblemon.hideparty:key.keyboard.unknown
 key_key.cobblemon.summary:key.keyboard.h
 key_key.cobblemon.downshiftparty:key.keyboard.down
