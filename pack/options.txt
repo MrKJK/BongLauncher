@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["serilum_mod_translations","vanilla","fabric","mod_resources","mod/cobblemonraiddens:msdadvancements","moonlight:merged_pack","continuity:glass_pane_culling_fix","continuity:default","file/Low Shield.zip","file/Low Fire.zip","file/XaerosCobblemon-3.0.4_stars+1.7.0.zip","file/FA+Player-v1.1.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/Dramatic Skys Demo 1.5.3.36.6.zip","file/Cobblemotion v1.6.zip","file/Better-Leaves-9.6.zip"]
+resourcePacks:["serilum_mod_translations","vanilla","fabric","mod_resources","mod/cobblemonraiddens:msdadvancements","moonlight:merged_pack","continuity:glass_pane_culling_fix","continuity:default","file/Low Shield.zip","file/Low Fire.zip","file/XaerosCobblemon-3.0.4_stars+1.7.0.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/Dramatic Skys Demo 1.5.3.36.6.zip","file/Cobblemotion v1.6.zip","file/Better-Leaves-9.6.zip","mod/hmi_animations:resourcepacks/pack_test","file/§eExtended_Illumina_NEA_1.21.5.zip","file/Blockier Goat Horn v1.2.zip","file/Amazing Mace 3D.zip"]
 incompatibleResourcePacks:["file/Low Shield.zip"]
 lastServer:
 lang:ko_kr
@@ -266,6 +266,11 @@ key_gui.xaero_alternative_list_players:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
+key_key.holdmyitems.debug_tables:key.keyboard.f9
+key_key.holdmyitems.inspect:key.keyboard.c
+key_key.holdmyitems.open_config:key.keyboard.unknown
+key_key.holdmyitems.debug_info:key.keyboard.unknown
+key_key.hmi_animation_editor.open:key.keyboard.unknown
 key_key.presencefootsteps.settings:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 soundCategory_master:1.0
@@ -278,7 +283,7 @@ soundCategory_neutral:1.0
 soundCategory_player:0.3028169014084507
 soundCategory_ambient:0.30985915492957744
 soundCategory_voice:1.0
-modelPart_cape:true
+modelPart_cape:false
 modelPart_jacket:true
 modelPart_left_sleeve:true
 modelPart_right_sleeve:true

@@ -65,10 +65,6 @@
   "gameOptions": {
     "applyMode": "once",
     "lang": "ko_kr",
-    "resourcePacks": [
-      "vanilla"
-    ],
-    "incompatibleResourcePacks": [],
     "keyBindings": {}
   },
   "security": {
