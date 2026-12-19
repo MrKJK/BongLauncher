@@ -54,9 +54,9 @@
 		#Enable bushes tumbling across dry sandy biomes
 		tumbleweeds = true
 		#Enable a rainbow in the sky after it stops raining during the day
-		rainbows = true
+		rainbows = false
 		#Show a one-time chat message listing the effects added by an update when you open a world that existed before it
-		updateNotice = true
+		updateNotice = false
 
 	#Advanced Particle Settings
 	[general.advancedSettings]
