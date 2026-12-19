@@ -1,0 +1,1021 @@
+{
+  "_설명": "모험 수첩 상점. 서버 config/rpgtowns/shop.json 을 고친 뒤 /모험관리 상점새로고침 으로 바로 적용된다. item 은 아이템 id, tag 는 #없이 아이템 태그, price 는 가격(₽), per 가 있으면 그 개수(보통 64개 = 1세트)마다의 가격.",
+  "sellDailyLimit": 3000,
+  "buy": [
+    {
+      "name": "몬스터볼",
+      "icon": "cobblemon:poke_ball",
+      "items": [
+        {
+          "item": "cobblemon:poke_ball",
+          "price": 20
+        },
+        {
+          "item": "cobblemon:premier_ball",
+          "price": 25
+        },
+        {
+          "item": "cobblemon:great_ball",
+          "price": 60
+        },
+        {
+          "item": "cobblemon:ultra_ball",
+          "price": 150
+        },
+        {
+          "item": "cobblemon:heal_ball",
+          "price": 40
+        },
+        {
+          "item": "cobblemon:net_ball",
+          "price": 120
+        },
+        {
+          "item": "cobblemon:dive_ball",
+          "price": 120
+        },
+        {
+          "item": "cobblemon:nest_ball",
+          "price": 120
+        },
+        {
+          "item": "cobblemon:dusk_ball",
+          "price": 150
+        },
+        {
+          "item": "cobblemon:quick_ball",
+          "price": 180
+        },
+        {
+          "item": "cobblemon:timer_ball",
+          "price": 150
+        },
+        {
+          "item": "cobblemon:repeat_ball",
+          "price": 150
+        },
+        {
+          "item": "cobblemon:luxury_ball",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "name": "회복약",
+      "icon": "cobblemon:potion",
+      "items": [
+        {
+          "item": "cobblemon:potion",
+          "price": 30
+        },
+        {
+          "item": "cobblemon:super_potion",
+          "price": 70
+        },
+        {
+          "item": "cobblemon:hyper_potion",
+          "price": 150
+        },
+        {
+          "item": "cobblemon:max_potion",
+          "price": 300
+        },
+        {
+          "item": "cobblemon:full_restore",
+          "price": 400
+        },
+        {
+          "item": "cobblemon:revive",
+          "price": 250
+        },
+        {
+          "item": "cobblemon:max_revive",
+          "price": 600
+        },
+        {
+          "item": "cobblemon:antidote",
+          "price": 20
+        },
+        {
+          "item": "cobblemon:paralyze_heal",
+          "price": 20
+        },
+        {
+          "item": "cobblemon:awakening",
+          "price": 20
+        },
+        {
+          "item": "cobblemon:burn_heal",
+          "price": 20
+        },
+        {
+          "item": "cobblemon:ice_heal",
+          "price": 20
+        },
+        {
+          "item": "cobblemon:full_heal",
+          "price": 80
+        },
+        {
+          "item": "cobblemon:ether",
+          "price": 120
+        },
+        {
+          "item": "cobblemon:elixir",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "name": "성장",
+      "icon": "cobblemon:rare_candy",
+      "items": [
+        {
+          "item": "cobblemon:exp_candy_xs",
+          "price": 50
+        },
+        {
+          "item": "cobblemon:exp_candy_s",
+          "price": 150
+        },
+        {
+          "item": "cobblemon:exp_candy_m",
+          "price": 500
+        },
+        {
+          "item": "cobblemon:rare_candy",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:hp_up",
+          "price": 800
+        },
+        {
+          "item": "cobblemon:protein",
+          "price": 800
+        },
+        {
+          "item": "cobblemon:iron",
+          "price": 800
+        },
+        {
+          "item": "cobblemon:calcium",
+          "price": 800
+        },
+        {
+          "item": "cobblemon:zinc",
+          "price": 800
+        },
+        {
+          "item": "cobblemon:carbos",
+          "price": 800
+        },
+        {
+          "item": "cobblemon:pp_up",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:adamant_mint",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:modest_mint",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:jolly_mint",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:timid_mint",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:bold_mint",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:calm_mint",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:ability_capsule",
+          "price": 3000
+        }
+      ]
+    },
+    {
+      "name": "진화 도구",
+      "icon": "cobblemon:fire_stone",
+      "items": [
+        {
+          "item": "cobblemon:fire_stone",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:water_stone",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:thunder_stone",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:leaf_stone",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:ice_stone",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:moon_stone",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:sun_stone",
+          "price": 1000
+        },
+        {
+          "item": "cobblemon:shiny_stone",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:dusk_stone",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:dawn_stone",
+          "price": 1200
+        },
+        {
+          "item": "cobblemon:link_cable",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:kings_rock",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:metal_coat",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:dragon_scale",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:upgrade",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:protector",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:electirizer",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:magmarizer",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:reaper_cloth",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:razor_claw",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:razor_fang",
+          "price": 1500
+        },
+        {
+          "item": "cobblemon:oval_stone",
+          "price": 800
+        }
+      ]
+    },
+    {
+      "name": "생활 용품",
+      "icon": "dew_drop_watering_cans:iron_watering_can",
+      "items": [
+        {
+          "item": "minecraft:fishing_rod",
+          "price": 50
+        },
+        {
+          "item": "stardew_fishing:cork_bobber",
+          "price": 800
+        },
+        {
+          "item": "stardew_fishing:trap_bobber",
+          "price": 800
+        },
+        {
+          "item": "stardew_fishing:sonar_bobber",
+          "price": 1000
+        },
+        {
+          "item": "stardew_fishing:treasure_bobber",
+          "price": 1200
+        },
+        {
+          "item": "stardew_fishing:quality_bobber",
+          "price": 1500
+        },
+        {
+          "item": "dew_drop_watering_cans:copper_watering_can",
+          "price": 150
+        },
+        {
+          "item": "dew_drop_watering_cans:iron_watering_can",
+          "price": 400
+        },
+        {
+          "item": "dew_drop_watering_cans:gold_watering_can",
+          "price": 800
+        },
+        {
+          "item": "dew_drop_watering_cans:diamond_watering_can",
+          "price": 2500
+        },
+        {
+          "item": "dew_drop_watering_cans:netherite_watering_can",
+          "price": 8000
+        },
+        {
+          "item": "farmersdelight:flint_knife",
+          "price": 30
+        },
+        {
+          "item": "farmersdelight:iron_knife",
+          "price": 150
+        },
+        {
+          "item": "farmersdelight:golden_knife",
+          "price": 200
+        },
+        {
+          "item": "farmersdelight:diamond_knife",
+          "price": 1500
+        },
+        {
+          "item": "farmersdelight:cooking_pot",
+          "price": 300
+        },
+        {
+          "item": "farmersdelight:skillet",
+          "price": 200
+        },
+        {
+          "item": "farmersdelight:cutting_board",
+          "price": 60
+        },
+        {
+          "item": "farmersdelight:cabbage_seeds",
+          "price": 10
+        },
+        {
+          "item": "farmersdelight:tomato_seeds",
+          "price": 10
+        },
+        {
+          "item": "farmersdelight:onion",
+          "price": 10
+        },
+        {
+          "item": "farmersdelight:rice",
+          "price": 10
+        },
+        {
+          "item": "farmersdelight:organic_compost",
+          "price": 30
+        },
+        {
+          "item": "farmersdelight:rich_soil",
+          "price": 20
+        },
+        {
+          "item": "minecraft:bone_meal",
+          "price": 160,
+          "per": 64
+        },
+        {
+          "item": "minecraft:composter",
+          "price": 20
+        },
+        {
+          "item": "minecraft:iron_hoe",
+          "price": 80
+        },
+        {
+          "item": "minecraft:shears",
+          "price": 30
+        },
+        {
+          "item": "minecraft:bucket",
+          "price": 80
+        },
+        {
+          "item": "minecraft:lead",
+          "price": 30
+        },
+        {
+          "item": "minecraft:name_tag",
+          "price": 200
+        },
+        {
+          "item": "animal_feeding_trough:feeding_trough",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "name": "탐험 용품",
+      "icon": "rpgtowns:escape_rope",
+      "items": [
+        {
+          "item": "rpgtowns:repel",
+          "price": 200
+        },
+        {
+          "item": "rpgtowns:super_repel",
+          "price": 350
+        },
+        {
+          "item": "rpgtowns:max_repel",
+          "price": 500
+        },
+        {
+          "item": "rpgtowns:escape_rope",
+          "price": 150
+        },
+        {
+          "item": "minecraft:torch",
+          "price": 40,
+          "per": 64
+        },
+        {
+          "item": "minecraft:lantern",
+          "price": 10
+        },
+        {
+          "item": "minecraft:ladder",
+          "price": 40,
+          "per": 64
+        },
+        {
+          "item": "minecraft:map",
+          "price": 20
+        },
+        {
+          "item": "minecraft:compass",
+          "price": 40
+        },
+        {
+          "item": "minecraft:clock",
+          "price": 60
+        },
+        {
+          "item": "minecraft:spyglass",
+          "price": 60
+        },
+        {
+          "item": "minecraft:bread",
+          "price": 96,
+          "per": 64
+        },
+        {
+          "item": "minecraft:cooked_beef",
+          "price": 8
+        },
+        {
+          "item": "minecraft:golden_carrot",
+          "price": 20
+        },
+        {
+          "item": "comforts:sleeping_bag_white",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "name": "이동수단",
+      "icon": "immersive_aircraft:biplane",
+      "items": [
+        {
+          "item": "minecraft:oak_boat",
+          "price": 30
+        },
+        {
+          "item": "minecraft:oak_chest_boat",
+          "price": 60
+        },
+        {
+          "item": "minecraft:saddle",
+          "price": 200
+        },
+        {
+          "item": "minecraft:minecart",
+          "price": 100
+        },
+        {
+          "item": "minecraft:rail",
+          "price": 320,
+          "per": 64
+        },
+        {
+          "item": "minecraft:powered_rail",
+          "price": 30
+        },
+        {
+          "item": "smallships:oak_cog",
+          "price": 1500
+        },
+        {
+          "item": "smallships:oak_dhow",
+          "price": 2000
+        },
+        {
+          "item": "smallships:oak_drakkar",
+          "price": 3000
+        },
+        {
+          "item": "smallships:oak_brigg",
+          "price": 3000
+        },
+        {
+          "item": "smallships:oak_caravel",
+          "price": 3500
+        },
+        {
+          "item": "smallships:oak_galley",
+          "price": 4000
+        },
+        {
+          "item": "smallships:oak_galleon",
+          "price": 6000
+        },
+        {
+          "item": "immersive_aircraft:gyrodyne",
+          "price": 2000
+        },
+        {
+          "item": "immersive_aircraft:quadrocopter",
+          "price": 2500
+        },
+        {
+          "item": "immersive_aircraft:biplane",
+          "price": 3000
+        },
+        {
+          "item": "immersive_aircraft:airship",
+          "price": 4000
+        },
+        {
+          "item": "immersive_aircraft:cargo_airship",
+          "price": 6000
+        }
+      ]
+    },
+    {
+      "name": "특별 아이템",
+      "icon": "rpgtowns:nick_gradient",
+      "items": [
+        {
+          "item": "rpgtowns:land_deed",
+          "price": 5000
+        },
+        {
+          "item": "rpgtowns:nick_color",
+          "price": 3000
+        },
+        {
+          "item": "rpgtowns:nick_gradient",
+          "price": 8000
+        },
+        {
+          "item": "rpgtowns:return_ticket",
+          "price": 300
+        },
+        {
+          "item": "rpgtowns:exp_boost_15",
+          "price": 4000
+        },
+        {
+          "item": "rpgtowns:exp_boost_20",
+          "price": 8000
+        },
+        {
+          "item": "rpgtowns:exp_boost_40",
+          "price": 20000
+        },
+        {
+          "item": "rpgtowns:shiny_charm",
+          "price": 12000
+        },
+        {
+          "item": "rpgtowns:gender_changer",
+          "price": 30000
+        },
+        {
+          "item": "rpgtowns:shiny_changer",
+          "price": 300000
+        },
+        {
+          "item": "rpgtowns:fly_ticket",
+          "price": 6000
+        }
+      ]
+    }
+  ],
+  "sell": [
+    {
+      "name": "나무열매",
+      "icon": "cobblemon:oran_berry",
+      "items": [
+        {
+          "tag": "#c:berries",
+          "price": 16,
+          "per": 64
+        }
+      ]
+    },
+    {
+      "name": "작물",
+      "icon": "minecraft:wheat",
+      "items": [
+        {
+          "item": "minecraft:wheat",
+          "price": 4,
+          "per": 64
+        },
+        {
+          "item": "minecraft:carrot",
+          "price": 4,
+          "per": 64
+        },
+        {
+          "item": "minecraft:potato",
+          "price": 4,
+          "per": 64
+        },
+        {
+          "item": "minecraft:beetroot",
+          "price": 4,
+          "per": 64
+        },
+        {
+          "item": "farmersdelight:cabbage",
+          "price": 5,
+          "per": 64
+        },
+        {
+          "item": "farmersdelight:tomato",
+          "price": 5,
+          "per": 64
+        },
+        {
+          "item": "farmersdelight:onion",
+          "price": 5,
+          "per": 64
+        },
+        {
+          "item": "farmersdelight:rice",
+          "price": 5,
+          "per": 64
+        },
+        {
+          "item": "minecraft:melon_slice",
+          "price": 2,
+          "per": 64
+        },
+        {
+          "item": "minecraft:pumpkin",
+          "price": 6,
+          "per": 64
+        },
+        {
+          "item": "minecraft:sugar_cane",
+          "price": 2,
+          "per": 64
+        },
+        {
+          "item": "minecraft:cocoa_beans",
+          "price": 4,
+          "per": 64
+        },
+        {
+          "item": "minecraft:sweet_berries",
+          "price": 2,
+          "per": 64
+        },
+        {
+          "item": "minecraft:glow_berries",
+          "price": 4,
+          "per": 64
+        },
+        {
+          "item": "minecraft:cactus",
+          "price": 2,
+          "per": 64
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "price": 5,
+          "per": 64
+        },
+        {
+          "item": "cobblemon:medicinal_leek",
+          "price": 12,
+          "per": 64
+        },
+        {
+          "item": "cobblemon:vivichoke",
+          "price": 16,
+          "per": 64
+        }
+      ],
+      "per": 64
+    },
+    {
+      "name": "물고기",
+      "icon": "minecraft:cod",
+      "items": [
+        {
+          "item": "minecraft:cod",
+          "price": 1
+        },
+        {
+          "item": "minecraft:salmon",
+          "price": 2
+        },
+        {
+          "item": "minecraft:pufferfish",
+          "price": 2
+        },
+        {
+          "item": "minecraft:tropical_fish",
+          "price": 3
+        },
+        {
+          "item": "stardew_fishing:goliath_grouper",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:vampire_payara",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:golden_snook",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:sabretoothed_tigerfish",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:chromatic_arapaima",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:cyclops_mahimahi",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:storm_tarpon",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:blazing_oarfish",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:crystalline_snakehead",
+          "price": 150
+        },
+        {
+          "item": "stardew_fishing:demon_gar",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "name": "볼 재료",
+      "icon": "cobblemon:red_apricorn",
+      "items": [
+        {
+          "tag": "cobblemon:apricorns",
+          "price": 24,
+          "per": 64
+        },
+        {
+          "item": "cobblemon:tumblestone",
+          "price": 4
+        },
+        {
+          "item": "cobblemon:black_tumblestone",
+          "price": 5
+        },
+        {
+          "item": "cobblemon:sky_tumblestone",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "name": "광물",
+      "icon": "minecraft:raw_iron",
+      "items": [
+        {
+          "item": "minecraft:coal",
+          "price": 32,
+          "per": 64
+        },
+        {
+          "item": "minecraft:raw_copper",
+          "price": 24,
+          "per": 64
+        },
+        {
+          "item": "minecraft:raw_iron",
+          "price": 2
+        },
+        {
+          "item": "minecraft:raw_gold",
+          "price": 3
+        },
+        {
+          "item": "minecraft:redstone",
+          "price": 24,
+          "per": 64
+        },
+        {
+          "item": "minecraft:lapis_lazuli",
+          "price": 1
+        },
+        {
+          "item": "minecraft:quartz",
+          "price": 1
+        },
+        {
+          "item": "minecraft:amethyst_shard",
+          "price": 1
+        },
+        {
+          "item": "minecraft:emerald",
+          "price": 8
+        },
+        {
+          "item": "minecraft:diamond",
+          "price": 25
+        },
+        {
+          "item": "minecraft:netherite_scrap",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "name": "포켓몬 드롭",
+      "icon": "cobblemon:silver_powder",
+      "items": [
+        {
+          "item": "cobblemon:silver_powder",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:poison_barb",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:sharp_beak",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:soft_sand",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:spell_tag",
+          "price": 10
+        },
+        {
+          "item": "cobblemon:miracle_seed",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:mystic_water",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:never_melt_ice",
+          "price": 10
+        },
+        {
+          "item": "cobblemon:twisted_spoon",
+          "price": 10
+        },
+        {
+          "item": "cobblemon:black_belt",
+          "price": 10
+        },
+        {
+          "item": "cobblemon:black_glasses",
+          "price": 10
+        },
+        {
+          "item": "cobblemon:magnet",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:silk_scarf",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:dragon_fang",
+          "price": 15
+        },
+        {
+          "item": "cobblemon:hard_stone",
+          "price": 8
+        },
+        {
+          "item": "cobblemon:fairy_feather",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "name": "몬스터 드롭",
+      "icon": "minecraft:bone",
+      "items": [
+        {
+          "item": "minecraft:rotten_flesh",
+          "price": 4,
+          "per": 64
+        },
+        {
+          "item": "minecraft:bone",
+          "price": 6,
+          "per": 64
+        },
+        {
+          "item": "minecraft:string",
+          "price": 6,
+          "per": 64
+        },
+        {
+          "item": "minecraft:spider_eye",
+          "price": 6,
+          "per": 64
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "price": 12,
+          "per": 64
+        },
+        {
+          "item": "minecraft:feather",
+          "price": 6,
+          "per": 64
+        },
+        {
+          "item": "minecraft:leather",
+          "price": 12,
+          "per": 64
+        },
+        {
+          "item": "minecraft:slime_ball",
+          "price": 16,
+          "per": 64
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "price": 4
+        },
+        {
+          "item": "minecraft:blaze_rod",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "name": "화석·유물",
+      "icon": "cobblemon:helix_fossil",
+      "items": [
+        {
+          "tag": "cobblemon:fossils",
+          "price": 40
+        },
+        {
+          "item": "cobblemon:relic_coin",
+          "price": 50
+        }
+      ]
+    }
+  ]
+}

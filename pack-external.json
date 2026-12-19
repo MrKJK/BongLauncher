@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "path": "mods/Cobblemon-neoforge-1.8.4+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/xsVHrAsY/Cobblemon-neoforge-1.8.4%2B1.21.1.jar",
+    "size": 141635727,
+    "sha256": "89306baca7b4332fc4dcc448507b45ca0133254c70f77990a63c500ed9a7b863",
+    "required": true
+  }
+]

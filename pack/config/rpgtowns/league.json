@@ -1,0 +1,241 @@
+{
+  "_설명": "체육관·사천왕·챔피언 설정. 고친 뒤 /모험관리 리그새로고침 으로 바로 적용된다. party 는 코블몬 포켓몬 속성 문자열이고, ev=atk|spa|tank|mix 는 노력치 배분(이 모드가 따로 읽음). ivs 는 모든 개체값, evScale 은 노력치 비율(1 = 최대), skill 은 NPC 배틀 실력(0~5). skin 은 config/rpgtowns/skins/<이름>.png 스킨 그림(없으면 모드에 든 기본 그림). evs=체력,공격,방어,특공,특방,스피드 로 노력치를 직접 정할 수 있다. gimmick=mega|tera|dynamax 를 붙인 포켓몬은 배틀에 나오면 한 번 메가진화/테라스탈(tera_type)/다이맥스 한다. 메가진화 X/Y 가 있는 포켓몬은 gimmick=mega_x 또는 mega_y 를 쓴다.",
+  "e4TimeLimitMinutes": 120,
+  "championDefendMoney": 2000,
+  "gyms": [
+    {
+      "name": "체렌",
+      "type": "노말",
+      "badge": "cobblemonpokemonbadges:basic_badge",
+      "badgeName": "베이직배지",
+      "money": 1500,
+      "rematchMoney": 150,
+      "skill": 4,
+      "ivs": 20,
+      "evScale": 0.3,
+      "skin": "cheren",
+      "party": [
+        "minccino level=16 nature=jolly ability=skilllink held_item=cobblemon:oran_berry moves=tailslap,bulletseed,aquatail,uturn ev=atk",
+        "porygon level=17 nature=bold ability=download held_item=cobblemon:eviolite moves=triattack,thunderwave,recover,psybeam ev=tank",
+        "herdier level=20 nature=adamant ability=intimidate held_item=cobblemon:eviolite moves=takedown,crunch,workup,retaliate ev=atk"
+      ]
+    },
+    {
+      "name": "보미카",
+      "type": "독",
+      "badge": "rpgtowns:toxic_badge",
+      "badgeName": "톡식배지",
+      "money": 2500,
+      "rematchMoney": 250,
+      "skill": 4,
+      "ivs": 22,
+      "evScale": 0.4,
+      "skin": "roxie",
+      "party": [
+        "mareanie level=25 nature=bold ability=regenerator held_item=cobblemon:eviolite moves=toxicspikes,venoshock,recover,bite ev=tank",
+        "haunter level=27 nature=timid ability=levitate held_item=cobblemon:life_orb moves=shadowball,sludgebomb,hypnosis,dazzlinggleam ev=spa",
+        "scolipede level=30 nature=jolly ability=speedboost held_item=cobblemon:poison_barb moves=poisontail,bugbite,rockslide,protect ev=atk"
+      ]
+    },
+    {
+      "name": "아티",
+      "type": "벌레",
+      "badge": "cobblemonpokemonbadges:insect_badge",
+      "badgeName": "비틀배지",
+      "money": 3500,
+      "rematchMoney": 350,
+      "skill": 5,
+      "ivs": 24,
+      "evScale": 0.5,
+      "skin": "burgh",
+      "party": [
+        "forretress level=32 nature=relaxed ability=sturdy held_item=cobblemon:leftovers moves=spikes,rapidspin,gyroball,stealthrock ev=tank",
+        "scizor level=35 nature=adamant ability=technician held_item=cobblemon:life_orb moves=bulletpunch,bugbite,swordsdance,aerialace ev=atk",
+        "escavalier level=37 nature=adamant ability=shellarmor held_item=cobblemon:sitrus_berry moves=ironhead,xscissor,swordsdance,drillrun ev=atk",
+        "leavanny level=40 nature=jolly ability=swarm held_item=cobblemon:silver_powder moves=xscissor,leafblade,swordsdance,poisonjab ev=atk"
+      ]
+    },
+    {
+      "name": "카밀레",
+      "type": "전기",
+      "badge": "cobblemonpokemonbadges:bolt_badge",
+      "badgeName": "볼트배지",
+      "money": 4500,
+      "rematchMoney": 450,
+      "skill": 5,
+      "ivs": 26,
+      "evScale": 0.6,
+      "skin": "elesa",
+      "party": [
+        "galvantula level=43 nature=timid ability=compoundeyes held_item=cobblemon:focus_sash moves=thunder,bugbuzz,energyball,stickyweb ev=spa",
+        "magneton level=45 nature=modest ability=magnetpull held_item=cobblemon:eviolite moves=thunderbolt,flashcannon,voltswitch,thunderwave ev=spa",
+        "rotom appliance=wash level=47 nature=bold ability=levitate held_item=cobblemon:leftovers moves=hydropump,voltswitch,willowisp,painsplit ev=tank",
+        "zebstrika level=50 nature=jolly ability=sapsipper held_item=cobblemon:life_orb moves=wildcharge,flamecharge,voltswitch,highhorsepower ev=atk"
+      ]
+    },
+    {
+      "name": "야콘",
+      "type": "땅",
+      "badge": "cobblemonpokemonbadges:quake_badge",
+      "badgeName": "퀘이크배지",
+      "money": 5500,
+      "rematchMoney": 550,
+      "skill": 5,
+      "ivs": 28,
+      "evScale": 0.7,
+      "skin": "clay",
+      "party": [
+        "clodsire level=52 nature=careful ability=waterabsorb held_item=cobblemon:leftovers moves=earthquake,poisonjab,recover,toxicspikes ev=tank",
+        "mamoswine level=54 nature=adamant ability=thickfat held_item=cobblemon:life_orb moves=earthquake,iciclecrash,iceshard,knockoff ev=atk",
+        "hippowdon level=56 nature=impish ability=sandstream held_item=cobblemon:leftovers moves=earthquake,slackoff,stealthrock,whirlwind ev=tank",
+        "gliscor level=58 nature=impish ability=hypercutter held_item=cobblemon:leftovers moves=earthquake,acrobatics,knockoff,swordsdance ev=tank",
+        "excadrill level=60 nature=jolly ability=sandrush held_item=cobblemon:focus_sash moves=earthquake,ironhead,rockslide,swordsdance ev=atk"
+      ]
+    },
+    {
+      "name": "풍란",
+      "type": "비행",
+      "badge": "cobblemonpokemonbadges:jet_badge",
+      "badgeName": "제트배지",
+      "money": 6500,
+      "rematchMoney": 650,
+      "skill": 5,
+      "ivs": 30,
+      "evScale": 0.8,
+      "skin": "skyla",
+      "party": [
+        "corviknight level=67 nature=impish ability=pressure held_item=cobblemon:leftovers moves=bravebird,bodypress,roost,defog ev=tank",
+        "talonflame level=69 nature=jolly ability=galewings held_item=cobblemon:sharp_beak moves=bravebird,flareblitz,swordsdance,roost ev=atk",
+        "staraptor level=71 nature=jolly ability=reckless held_item=cobblemon:choice_scarf moves=bravebird,closecombat,doubleedge,uturn ev=atk",
+        "braviary level=73 nature=adamant ability=sheerforce held_item=cobblemon:life_orb moves=bravebird,closecombat,rockslide,bulkup ev=atk",
+        "swanna level=75 nature=modest ability=hydration held_item=cobblemon:leftovers moves=hurricane,scald,roost,icebeam ev=spa"
+      ]
+    },
+    {
+      "name": "사간",
+      "type": "드래곤",
+      "badge": "cobblemonpokemonbadges:legend_badge",
+      "badgeName": "레전드배지",
+      "money": 7500,
+      "rematchMoney": 750,
+      "skill": 5,
+      "ivs": 31,
+      "evScale": 0.9,
+      "skin": "drayden",
+      "party": [
+        "kingdra level=78 nature=modest ability=sniper held_item=cobblemon:scope_lens moves=dracometeor,hydropump,icebeam,focusenergy ev=spa",
+        "baxcalibur level=79 nature=jolly ability=thermalexchange held_item=cobblemon:loaded_dice moves=iciclespear,glaiverush,earthquake,dragondance ev=atk",
+        "goodra level=81 nature=modest ability=sapsipper held_item=cobblemon:assault_vest moves=dracometeor,sludgebomb,fireblast,thunderbolt ev=mix",
+        "dragapult level=82 nature=jolly ability=infiltrator held_item=cobblemon:life_orb moves=dragondance,dragondarts,phantomforce,suckerpunch ev=atk",
+        "hydreigon level=84 nature=timid ability=levitate held_item=cobblemon:life_orb moves=dracometeor,darkpulse,flamethrower,uturn ev=spa",
+        "haxorus level=85 nature=jolly ability=moldbreaker held_item=cobblemon:focus_sash moves=dragondance,outrage,earthquake,poisonjab ev=atk"
+      ]
+    },
+    {
+      "name": "시즈",
+      "type": "물",
+      "badge": "rpgtowns:wave_badge",
+      "badgeName": "웨이브배지",
+      "money": 9000,
+      "rematchMoney": 900,
+      "skill": 5,
+      "ivs": 31,
+      "evScale": 1,
+      "skin": "marlon",
+      "party": [
+        "samurott level=90 nature=adamant ability=torrent held_item=cobblemon:life_orb moves=razorshell,megahorn,swordsdance,aquajet ev=atk",
+        "azumarill level=91 nature=adamant ability=hugepower held_item=cobblemon:sitrus_berry moves=bellydrum,aquajet,playrough,knockoff ev=atk",
+        "primarina level=93 nature=modest ability=liquidvoice held_item=cobblemon:assault_vest moves=hypervoice,moonblast,psychicnoise,energyball ev=spa",
+        "swampert level=94 nature=adamant ability=torrent held_item=cobblemon:rindo_berry moves=waterfall,earthquake,stealthrock,icepunch ev=atk",
+        "greninja level=95 nature=timid ability=protean held_item=cobblemon:life_orb moves=hydropump,darkpulse,icebeam,gunkshot ev=mix",
+        "jellicent level=96 nature=calm ability=cursedbody held_item=cobblemon:leftovers moves=scald,shadowball,recover,willowisp ev=tank"
+      ]
+    }
+  ],
+  "elite": [
+    {
+      "name": "단델",
+      "type": "가라르 챔피언",
+      "money": 8000,
+      "skill": 5,
+      "ivs": 31,
+      "evScale": 1,
+      "skin": "leon",
+      "party": [
+        "aegislash level=100 nature=quiet ability=stancechange held_item=cobblemon:weakness_policy moves=kingsshield,shadowball,flashcannon,shadowsneak evs=252,0,0,252,4,0",
+        "dragapult level=100 nature=jolly ability=clearbody held_item=cobblemon:choice_band moves=dragondarts,phantomforce,uturn,suckerpunch evs=0,252,4,0,0,252",
+        "haxorus level=100 nature=jolly ability=moldbreaker held_item=cobblemon:lum_berry moves=dragondance,outrage,earthquake,poisonjab evs=0,252,4,0,0,252",
+        "seismitoad level=100 nature=bold ability=waterabsorb held_item=cobblemon:leftovers moves=stealthrock,scald,earthpower,knockoff evs=252,0,252,0,4,0",
+        "eternatus level=100 nature=timid ability=pressure held_item=cobblemon:power_herb moves=meteorbeam,dynamaxcannon,sludgebomb,flamethrower tera_type=dragon gimmick=tera evs=0,0,4,252,0,252",
+        "cinderace level=100 nature=jolly ability=libero held_item=cobblemon:life_orb gmax_factor=true moves=pyroball,highjumpkick,uturn,suckerpunch gimmick=dynamax evs=0,252,4,0,0,252"
+      ]
+    },
+    {
+      "name": "난천",
+      "type": "신오 챔피언",
+      "money": 8000,
+      "skill": 5,
+      "ivs": 31,
+      "evScale": 1,
+      "skin": "cynthia",
+      "party": [
+        "spiritomb level=100 nature=careful ability=infiltrator held_item=cobblemon:leftovers moves=foulplay,willowisp,painsplit,suckerpunch evs=252,4,0,0,252,0",
+        "togekiss level=100 nature=timid ability=serenegrace held_item=cobblemon:leftovers moves=nastyplot,airslash,dazzlinggleam,roost evs=0,0,4,252,0,252",
+        "lucario level=100 nature=jolly ability=justified held_item=mega_showdown:lucarionite moves=swordsdance,closecombat,meteormash,extremespeed evs=0,252,4,0,0,252 gimmick=mega",
+        "milotic level=100 nature=bold ability=marvelscale held_item=cobblemon:flame_orb moves=scald,recover,icebeam,haze evs=252,0,252,0,4,0",
+        "giratina form=origin level=100 nature=modest ability=levitate held_item=cobblemon:life_orb moves=dracometeor,shadowball,earthpower,willowisp evs=4,0,0,252,0,252",
+        "garchomp level=100 nature=jolly ability=roughskin held_item=cobblemon:life_orb moves=swordsdance,earthquake,outrage,stoneedge gimmick=dynamax evs=0,252,4,0,0,252"
+      ]
+    },
+    {
+      "name": "목호",
+      "type": "성도 챔피언",
+      "money": 8000,
+      "skill": 5,
+      "ivs": 31,
+      "evScale": 1,
+      "skin": "lance",
+      "party": [
+        "aerodactyl level=100 nature=jolly ability=unnerve held_item=cobblemon:focus_sash moves=stealthrock,taunt,stoneedge,earthquake evs=0,252,4,0,0,252",
+        "gyarados level=100 nature=jolly ability=intimidate held_item=cobblemon:leftovers moves=dragondance,waterfall,earthquake,icefang evs=0,252,4,0,0,252",
+        "charizard level=100 nature=timid ability=solarpower held_item=cobblemon:life_orb moves=fireblast,hurricane,focusblast,roost evs=0,0,4,252,0,252",
+        "salamence level=100 nature=jolly ability=intimidate held_item=cobblemon:lum_berry moves=dragondance,outrage,earthquake,dualwingbeat evs=0,252,4,0,0,252",
+        "rayquaza level=100 nature=jolly ability=airlock held_item=cobblemon:life_orb moves=dragonascent,dragondance,extremespeed,earthquake gimmick=mega evs=0,252,4,0,0,252",
+        "dragonite level=100 nature=adamant ability=multiscale held_item=cobblemon:heavy_duty_boots moves=dragondance,extremespeed,earthquake,firepunch tera_type=normal gimmick=tera evs=0,252,4,0,0,252"
+      ]
+    },
+    {
+      "name": "성호",
+      "type": "호연 챔피언",
+      "money": 8000,
+      "skill": 5,
+      "ivs": 31,
+      "evScale": 1,
+      "skin": "steven",
+      "party": [
+        "skarmory level=100 nature=impish ability=sturdy held_item=cobblemon:rocky_helmet moves=stealthrock,spikes,bodypress,roost evs=252,0,252,0,4,0",
+        "excadrill level=100 nature=jolly ability=moldbreaker held_item=cobblemon:focus_sash moves=rapidspin,earthquake,ironhead,swordsdance evs=0,252,4,0,0,252",
+        "aggron level=100 nature=adamant ability=rockhead held_item=cobblemon:weakness_policy moves=headsmash,heavyslam,earthquake,rockpolish evs=252,252,0,0,4,0",
+        "tyrantrum level=100 nature=jolly ability=rockhead held_item=cobblemon:life_orb moves=dragondance,headsmash,outrage,earthquake evs=0,252,4,0,0,252",
+        "zacian level=100 nature=jolly ability=intrepidsword held_item=mega_showdown:rusted_sword moves=swordsdance,ironhead,playrough,closecombat tera_type=fairy gimmick=tera evs=0,252,4,0,0,252",
+        "metagross level=100 nature=jolly ability=clearbody held_item=mega_showdown:metagrossite moves=meteormash,zenheadbutt,earthquake,bulletpunch gimmick=mega evs=0,252,4,0,0,252"
+      ]
+    }
+  ],
+  "champion": {
+    "name": "레드",
+    "money": 30000,
+    "skill": 5,
+    "ivs": 31,
+    "evScale": 1,
+    "skin": "red",
+    "party": [
+      "pikachu level=100 nature=hasty ability=lightningrod held_item=cobblemon:light_ball moves=volttackle,fakeout,extremespeed,surf evs=0,252,0,4,0,252",
+      "espeon level=100 nature=timid ability=magicbounce held_item=cobblemon:leftovers moves=calmmind,psyshock,dazzlinggleam,shadowball evs=0,0,4,252,0,252",
+      "venusaur level=100 nature=calm ability=chlorophyll held_item=cobblemon:black_sludge moves=gigadrain,sludgebomb,earthpower,sleeppowder evs=252,0,4,0,252,0",
+      "charizard level=100 nature=timid ability=blaze held_item=cobblemon:life_orb gmax_factor=true moves=fireblast,airslash,focusblast,dragonpulse gimmick=dynamax evs=0,0,4,252,0,252",
+      "snorlax level=100 nature=adamant ability=thickfat held_item=cobblemon:sitrus_berry tera_type=normal moves=bellydrum,doubleedge,earthquake,crunch gimmick=tera evs=252,252,0,0,4,0",
+      "mewtwo level=100 nature=timid ability=pressure held_item=mega_showdown:mewtwonite_y moves=psystrike,aurasphere,icebeam,fireblast gimmick=mega_y evs=0,0,4,252,0,252"
+    ]
+  }
+}

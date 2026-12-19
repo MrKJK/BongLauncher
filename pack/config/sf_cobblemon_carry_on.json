@@ -1,0 +1,16 @@
+{
+  "//enabled": "Activa/desactiva todo el mod. Desactivado = Carry On se comporta como siempre (su lista negra bloquea cobblemon:*).",
+  "enabled": true,
+  "//allowOwnPokemon": "Permite cargar TUS Pokémon sacados de la Poké Ball. Al soltarlo sale el Pokémon real de tu equipo (nunca una copia).",
+  "allowOwnPokemon": true,
+  "//allowWildPokemon": "Permite cargar Pokémon salvajes (fuera de combate).",
+  "allowWildPokemon": false,
+  "//allowUncatchableWildPokemon": "Permite cargar salvajes marcados como no capturables (jefes, eventos...). Solo si allowWildPokemon=true.",
+  "allowUncatchableWildPokemon": false,
+  "//allowedBlocks": "Bloques de Cobblemon que se pueden cargar aunque Carry On tenga cobblemon:* en su lista negra. Formato: modid:bloque o #modid:tag. No añadas bloques de 2 alturas (PC, corral) ni multibloques de fósiles: se romperían.",
+  "allowedBlocks": [
+    "cobblemon:healing_machine",
+    "cobblemon:display_case",
+    "#cobblemon:gilded_chests"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "_설명": "전설 뽑기 설정. 확률은 % 단위. legendRate 전설(고른 초전설·환상), subLegendRate 준전설, rareRate 희귀. 나머지 확률은 흔함과 보통이 commonSplit 비율로 나눠요. 준전설은 같은 세대의 뽑기들에 나눠 들어가요. 고친 뒤 서버를 다시 켜면 적용돼요.",
+  "price1": 1000,
+  "price10": 10000,
+  "pity": 50,
+  "legendRate": 0.3,
+  "subLegendRate": 3,
+  "rareRate": 7,
+  "commonSplit": [
+    60,
+    27
+  ],
+  "loserLevel": 15,
+  "subLegendLevel": 30,
+  "legendLevel": 50,
+  "subLegendSets": {
+    "jirachi": [
+      "latias",
+      "latios"
+    ],
+    "deoxys": [
+      "latias",
+      "latios"
+    ],
+    "kyogre": [
+      "regirock",
+      "regice",
+      "registeel"
+    ],
+    "groudon": [
+      "regirock",
+      "regice",
+      "registeel"
+    ],
+    "rayquaza": [
+      "regirock",
+      "regice",
+      "registeel"
+    ],
+    "koraidon": [
+      "chienpao",
+      "chiyu"
+    ],
+    "miraidon": [
+      "tinglu",
+      "wochien"
+    ],
+    "terapagos": [
+      "ogerpon",
+      "fezandipiti"
+    ],
+    "pecharunt": [
+      "okidogi",
+      "munkidori"
+    ]
+  }
+}

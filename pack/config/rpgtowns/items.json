@@ -1,0 +1,9 @@
+{
+  "_설명": "특별 아이템 설정. expMinutes 는 경험치 부스터 한 개의 시간(분), shinyMinutes 는 이로치 부적 한 개의 시간(분), shinyMultiplier 는 부적을 쓰는 동안 색이 다른 포켓몬 확률의 배수, ropeMaxY 는 동굴탈출로프를 쓸 수 있는 높이(이보다 아래), waterHydratesFarmland 를 false 로 두면 물 근처 경작지가 젖지 않고 물뿌리개로만 젖어요(마른 경작지의 작물은 자라지 않아요), farmlandKeepChance 는 물을 준 경작지가 덜 마르게 하는 값(0~1, 클수록 오래 젖어 있음)",
+  "expMinutes": 30,
+  "shinyMinutes": 60,
+  "shinyMultiplier": 4,
+  "ropeMaxY": 50,
+  "waterHydratesFarmland": false,
+  "farmlandKeepChance": 0.65
+}

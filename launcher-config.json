@@ -50,7 +50,6 @@
       "saves/**",
       "mods/mcef-cache/**",
       "mods/mcef-libraries/**",
-      "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7/**",
       "config/sodium-fingerprint.json"
     ],
     "packId": "bong-neoforge-1.21.1-base"

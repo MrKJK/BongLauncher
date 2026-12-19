@@ -1,0 +1,16 @@
+{
+  "_설명": "출석 체크. needMinutes 분 접속하면 자동으로 그날 보상을 받아요. rewards 는 1일째부터 10일째까지 차례로, money 는 돈(₽), items 는 [아이템 id, 개수]. 고친 뒤 /모험관리 상점새로고침",
+  "needMinutes": 20,
+  "rewards": [
+    {"money": 300, "items": [["cobblemon:poke_ball", 5]]},
+    {"money": 300, "items": [["cobblemon:great_ball", 5]]},
+    {"money": 0, "items": [["rpgtowns:gacha_ticket_1", 1]]},
+    {"money": 500, "items": [["cobblemon:hyper_potion", 3]]},
+    {"money": 0, "items": [["cobblemon:ultra_ball", 5], ["rpgtowns:exp_boost_15", 1]]},
+    {"money": 1000, "items": [["rpgtowns:gacha_ticket_1", 1]]},
+    {"money": 0, "items": [["rpgtowns:gacha_ticket_10", 1]]},
+    {"money": 1500, "items": [["rpgtowns:shiny_charm", 1]]},
+    {"money": 2000, "items": [["cobblemon:rare_candy", 2], ["rpgtowns:exp_boost_20", 1]]},
+    {"money": 0, "items": [["cobblemon:master_ball", 1]]}
+  ]
+}

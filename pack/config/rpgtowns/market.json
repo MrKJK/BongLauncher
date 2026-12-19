@@ -1,0 +1,6 @@
+{
+  "_설명": "포켓몬 암시장과 아이템 거래소 설정. bidFeePercent 는 입찰할 때마다 받는 수수료(입찰가의 %, 돌려주지 않음). maxAuctions 는 한 사람이 동시에 경매할 수 있는 포켓몬 수, maxTrades 는 거래소에 동시에 올릴 수 있는 물건 수. 고친 뒤 서버를 다시 켜면 적용돼요.",
+  "bidFeePercent": 2.0,
+  "maxAuctions": 5,
+  "maxTrades": 20
+}
