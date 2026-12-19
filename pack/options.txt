@@ -123,7 +123,7 @@ key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_treechop.key.toggle_chopping:key.keyboard.unknown
 key_treechop.key.cycle_sneak_behavior:key.keyboard.unknown
-key_treechop.key.open_settings_overlay:key.keyboard.n
+key_treechop.key.open_settings_overlay:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_left:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_right:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_forward:key.keyboard.unknown
@@ -137,8 +137,8 @@ key_key.immersive_aircraft.fallback_control_push:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_use:key.keyboard.unknown
 key_key.immersive_aircraft.dismount:key.keyboard.b
 key_key.immersive_aircraft.boost:key.keyboard.unknown
-key_key.immersive_aircraft.mouse_control:key.keyboard.grave.accent
-key_key.immersive_aircraft.free_look:key.keyboard.left.alt
+key_key.immersive_aircraft.mouse_control:key.keyboard.unknown
+key_key.immersive_aircraft.free_look:key.keyboard.unknown
 key_gui.xaero_open_map:key.keyboard.x
 key_gui.xaero_open_settings:key.keyboard.right.bracket
 key_gui.xaero_world_map_server_settings:key.keyboard.unknown
@@ -232,7 +232,7 @@ key_key.cobblemonraiddens.mouse:key.keyboard.left.alt
 key_key.cobblemonraiddens.accept:key.keyboard.y
 key_key.cobblemonraiddens.deny:key.keyboard.n
 key_key.cobblemon-battle-extras.battle_logs:key.keyboard.unknown
-key_key.emotecraft.fastchoose:key.keyboard.c
+key_key.emotecraft.fastchoose:key.keyboard.b
 key_key.emotecraft.stop:key.keyboard.unknown
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
@@ -246,6 +246,7 @@ key_key.voice_chat_toggle_recording:key.keyboard.unknown
 key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_talkingheads.keybinding.modToggle:key.keyboard.unknown
 key_talkingheads.keybinding.modSettings:key.keyboard.unknown
+key_key.takeaseat.sit:key.keyboard.c
 key_key.koreanpatch.toggle_langtype:key.keyboard.right.alt
 key_key.koreanpatch.toggle_ime:key.keyboard.unknown
 key_gui.xaero_minimap_settings:key.keyboard.y
@@ -271,8 +272,8 @@ key_gui.xaero_alternative_list_players:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
-key_key.holdmyitems.debug_tables:key.keyboard.f9
-key_key.holdmyitems.inspect:key.keyboard.c
+key_key.holdmyitems.debug_tables:key.keyboard.unknown
+key_key.holdmyitems.inspect:key.keyboard.unknown
 key_key.holdmyitems.open_config:key.keyboard.unknown
 key_key.holdmyitems.debug_info:key.keyboard.unknown
 key_key.hmi_animation_editor.open:key.keyboard.unknown
