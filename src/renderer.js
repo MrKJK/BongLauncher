@@ -4,7 +4,7 @@ const elements = Object.fromEntries(
     "mc-version", "loader", "game-dir", "integrity", "auto-connect", "status",
     "progress", "log", "config", "login", "play", "play-label", "launcher-version",
     "settings-modal", "settings-close", "settings-save", "memory-range",
-    "memory-input", "memory-label", "server-resource-packs"
+    "memory-input", "memory-label", "memory-limit", "server-resource-packs"
   ].map((id) => [id, document.getElementById(id)])
 );
 
@@ -78,22 +78,21 @@ function formatMemory(mb) {
 function setMemoryValue(value) {
   const raw = Number(value);
   if (!Number.isFinite(raw)) return;
-  const min = Number(elements["memory-range"].min) || 2048;
-  const max = Number(elements["memory-range"].max) || 16384;
-  const mb = Math.max(min, Math.min(max, Math.round(raw / 512) * 512));
+  const min = Number(elements["memory-range"].min);
+  const max = Number(elements["memory-range"].max);
+  const mb = Math.max(min, Math.min(max, Math.round(raw)));
   elements["memory-range"].value = mb;
   elements["memory-input"].value = mb;
   elements["memory-label"].textContent = formatMemory(mb);
 }
 
 function renderSettings(settings) {
-  const min = settings?.minMemoryMb || 2048;
-  const max = Math.max(min, settings?.memoryLimitMb || 16384);
-  const value = Math.max(min, Math.min(max, settings?.maxMemoryMb || state.config.minecraft.maxMemoryMb));
+  const { minMemoryMb: min, memoryLimitMb: max, maxMemoryMb: value } = settings;
   elements["memory-range"].min = min;
   elements["memory-range"].max = max;
   elements["memory-input"].min = min;
   elements["memory-input"].max = max;
+  elements["memory-limit"].textContent = `최대 ${max.toLocaleString("ko-KR")} MB`;
   elements["server-resource-packs"].checked = settings?.acceptServerResourcePacks !== false;
   setMemoryValue(value);
 }
@@ -166,7 +165,12 @@ document.addEventListener("keydown", (event) => {
 });
 
 elements["memory-range"].addEventListener("input", (event) => setMemoryValue(event.target.value));
-elements["memory-input"].addEventListener("input", (event) => setMemoryValue(event.target.value));
+elements["memory-input"].addEventListener("input", (event) => {
+  if (event.target.validity.valid) setMemoryValue(event.target.valueAsNumber);
+});
+elements["memory-input"].addEventListener("change", (event) => {
+  setMemoryValue(event.target.value || state.settings.maxMemoryMb);
+});
 elements["settings-save"].addEventListener("click", async () => {
   elements["settings-save"].disabled = true;
   try {

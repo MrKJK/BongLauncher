@@ -348,9 +348,7 @@ async function updateLauncherState(patch) {
 }
 
 function memoryLimitMb() {
-  const totalMb = Math.floor(os.totalmem() / 1024 / 1024);
-  // Integrated GPUs share system RAM, so leave at least half for Windows and graphics.
-  return Math.max(2048, Math.min(32768, Math.floor(totalMb / 2 / 512) * 512));
+  return Math.floor(os.totalmem() / (1024 * 1024));
 }
 
 function applyLauncherState(state = {}) {
@@ -358,12 +356,14 @@ function applyLauncherState(state = {}) {
   if (typeof state.server?.acceptResourcePacks === "boolean") {
     config.server.acceptResourcePacks = state.server.acceptResourcePacks;
   }
+  const limitMb = memoryLimitMb();
+  config.minecraft.minMemoryMb = Math.min(config.minecraft.minMemoryMb, limitMb);
   const configuredMemoryMb = Number(config.minecraft.maxMemoryMb);
   const savedMemoryMb = Number(state.memory?.maxMemoryMb);
   const requestedMemoryMb = Number.isFinite(savedMemoryMb) ? savedMemoryMb : configuredMemoryMb;
   config.minecraft.maxMemoryMb = Math.max(
     config.minecraft.minMemoryMb,
-    Math.min(memoryLimitMb(), Math.round(requestedMemoryMb))
+    Math.min(limitMb, Math.round(requestedMemoryMb))
   );
 }
 

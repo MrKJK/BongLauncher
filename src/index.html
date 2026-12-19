@@ -78,12 +78,13 @@
           <span>램 할당량</span>
           <strong id="memory-label">- GB</strong>
         </label>
-        <input id="memory-range" class="memory-range" type="range" min="2048" max="16384" step="512">
+        <input id="memory-range" class="memory-range" type="range" step="1">
         <div class="memory-input-row">
-          <input id="memory-input" type="number" min="2048" step="512">
+          <input id="memory-input" type="number" step="1" required aria-label="램 할당량 (MB)">
           <span>MB</span>
+          <span id="memory-limit"></span>
         </div>
-        <p class="settings-help">값이 높을수록 Minecraft에 더 많은 메모리를 할당합니다. PC 전체 메모리보다 너무 크게 잡지 마세요.</p>
+        <p class="settings-help">Minecraft가 사용할 최대 메모리입니다. 운영체제와 다른 앱이 쓸 메모리도 남겨 두세요.</p>
         <label class="settings-toggle" for="server-resource-packs">
           <span class="settings-toggle-copy">
             <strong>서버 리소스팩 자동 적용</strong>
