@@ -347,6 +347,94 @@
           "price": 8000
         },
         {
+          "item": "astikorcartsredux:oak_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:spruce_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:birch_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:jungle_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:acacia_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:dark_oak_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:mangrove_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:cherry_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:bamboo_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:crimson_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:warped_supply_cart",
+          "price": 800
+        },
+        {
+          "item": "astikorcartsredux:oak_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:spruce_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:birch_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:jungle_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:acacia_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:dark_oak_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:mangrove_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:cherry_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:bamboo_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:crimson_animal_cart",
+          "price": 1000
+        },
+        {
+          "item": "astikorcartsredux:warped_animal_cart",
+          "price": 1000
+        },
+        {
           "item": "farmersdelight:flint_knife",
           "price": 30
         },
@@ -504,73 +592,8 @@
     },
     {
       "name": "이동수단",
-      "icon": "immersive_aircraft:biplane",
+      "icon": "immersive_aircraft:airship",
       "items": [
-        {
-          "item": "minecraft:oak_boat",
-          "price": 30
-        },
-        {
-          "item": "minecraft:oak_chest_boat",
-          "price": 60
-        },
-        {
-          "item": "minecraft:saddle",
-          "price": 200
-        },
-        {
-          "item": "minecraft:minecart",
-          "price": 100
-        },
-        {
-          "item": "minecraft:rail",
-          "price": 320,
-          "per": 64
-        },
-        {
-          "item": "minecraft:powered_rail",
-          "price": 30
-        },
-        {
-          "item": "smallships:oak_cog",
-          "price": 1500
-        },
-        {
-          "item": "smallships:oak_dhow",
-          "price": 2000
-        },
-        {
-          "item": "smallships:oak_drakkar",
-          "price": 3000
-        },
-        {
-          "item": "smallships:oak_brigg",
-          "price": 3000
-        },
-        {
-          "item": "smallships:oak_caravel",
-          "price": 3500
-        },
-        {
-          "item": "smallships:oak_galley",
-          "price": 4000
-        },
-        {
-          "item": "smallships:oak_galleon",
-          "price": 6000
-        },
-        {
-          "item": "immersive_aircraft:gyrodyne",
-          "price": 2000
-        },
-        {
-          "item": "immersive_aircraft:quadrocopter",
-          "price": 2500
-        },
-        {
-          "item": "immersive_aircraft:biplane",
-          "price": 3000
-        },
         {
           "item": "immersive_aircraft:airship",
           "price": 4000
@@ -578,6 +601,18 @@
         {
           "item": "immersive_aircraft:cargo_airship",
           "price": 6000
+        },
+        {
+          "item": "rpgtowns:aircraft_fuel",
+          "price": 200
+        },
+        {
+          "item": "smallships:oak_cog",
+          "price": 1500
+        },
+        {
+          "item": "smallships:oak_galley",
+          "price": 4000
         }
       ]
     },
@@ -876,6 +911,14 @@
         {
           "item": "minecraft:netherite_scrap",
           "price": 50
+        },
+        {
+          "item": "mega_showdown:keystone",
+          "price": 1000
+        },
+        {
+          "item": "mega_showdown:keystone_ore",
+          "price": 1000
         }
       ]
     },
