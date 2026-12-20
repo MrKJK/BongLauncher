@@ -29,7 +29,7 @@ death_storage_duration = -1
 		#The time passed (in ticks) after a corpse despawns (only if empty)
 		# Default: 600
 		# Range: > 20
-		time = 600
+		time = 20
 		#The time passed (in ticks) after a corpse despawns even if its not empty (-1 = never)
 		# Default: -1
 		# Range: > -1
