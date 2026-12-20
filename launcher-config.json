@@ -35,7 +35,8 @@
     "onceFiles": [
       "options.txt",
       "servers.dat",
-      "config/iris.properties"
+      "config/iris.properties",
+      "config/voicechat/voicechat-client.properties"
     ],
     "ignoredFiles": [
       "options.txt",
