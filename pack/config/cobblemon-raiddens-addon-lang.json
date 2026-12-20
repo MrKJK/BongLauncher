@@ -1,12 +1,12 @@
 {
-  "screen.raidcinematic.team.title": "Prepare Raid",
-  "screen.raidcinematic.team.boss_label": "RAID BOSS",
-  "screen.raidcinematic.team.tiers": "TIERS",
-  "screen.raidcinematic.team.select": "Choose your team",
-  "screen.raidcinematic.team.rules.party": "Up to %s Pokémon",
-  "screen.raidcinematic.team.rules.lives": "%s faint allowed",
-  "screen.raidcinematic.team.rules.lives_shared": "%s faints (shared)",
-  "screen.raidcinematic.team.players": "%s/%s players",
-  "screen.raidcinematic.team.start": "Start Raid",
-  "screen.raidcinematic.team.leave": "Leave"
+  "screen.raidcinematic.team.title": "레이드 준비",
+  "screen.raidcinematic.team.boss_label": "레이드 보스",
+  "screen.raidcinematic.team.tiers": "등급",
+  "screen.raidcinematic.team.select": "데려갈 포켓몬을 고르세요",
+  "screen.raidcinematic.team.rules.party": "최대 %s마리",
+  "screen.raidcinematic.team.rules.lives": "%s번 기절까지 괜찮아요",
+  "screen.raidcinematic.team.rules.lives_shared": "모두 합쳐 %s번 기절까지",
+  "screen.raidcinematic.team.players": "%s/%s명",
+  "screen.raidcinematic.team.start": "레이드 시작",
+  "screen.raidcinematic.team.leave": "나가기"
 }
