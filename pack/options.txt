@@ -232,8 +232,6 @@ key_key.cobblemonraiddens.mouse:key.keyboard.left.alt
 key_key.cobblemonraiddens.accept:key.keyboard.y
 key_key.cobblemonraiddens.deny:key.keyboard.n
 key_key.cobblemon-battle-extras.battle_logs:key.keyboard.unknown
-key_key.emotecraft.fastchoose:key.keyboard.b
-key_key.emotecraft.stop:key.keyboard.unknown
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
 key_key.mute_microphone:key.keyboard.m
