@@ -54,7 +54,15 @@
       "config/sodium-fingerprint.json",
       "config/rpgtowns-client.txt"
     ],
-    "packId": "bong-neoforge-1.21.1-base"
+    "packId": "bong-neoforge-1.21.1-base",
+    "mapResets": [
+      {
+        "id": "bongbongli-20261221",
+        "server": "Multiplayer_bongbongli.kr",
+        "accounts": [],
+        "//": "accounts 를 비우면 모든 유저, 닉네임을 적으면 그 유저만. 다시 초기화하려면 새 id 로 항목을 추가"
+      }
+    ]
   },
   "updates": {
     "enabled": true,

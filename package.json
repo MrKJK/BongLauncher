@@ -1,6 +1,6 @@
 {
   "name": "bonglauncher",
-  "version": "0.2.30",
+  "version": "0.2.31",
   "description": "Minecraft server-specific launcher with Microsoft login, modpack sync, integrity checks, and server status.",
   "main": "src/main.cjs",
   "type": "commonjs",
@@ -11,7 +11,7 @@
     "prebuild:release": "npm run pack:prepare",
     "prebuild:mac": "npm run pack:prepare",
     "start": "electron .",
-    "check": "node --check src/main.cjs && node --check src/server-list.cjs && node --check src/java-runtime.cjs && node --check src/preload.cjs && node --check src/renderer.js && node tools/test-java-runtime.cjs && node tools/test-fabric-profile.cjs",
+    "check": "node --check src/main.cjs && node --check src/server-list.cjs && node --check src/java-runtime.cjs && node --check src/preload.cjs && node --check src/renderer.js && node tools/test-java-runtime.cjs && node tools/test-fabric-profile.cjs && node --check src/map-reset.cjs && node tools/test-map-reset.cjs",
     "build": "electron-builder --win nsis portable --publish never",
     "build:release": "electron-builder --win nsis portable --publish never",
     "build:mac": "electron-builder --mac dmg zip --universal --publish never",

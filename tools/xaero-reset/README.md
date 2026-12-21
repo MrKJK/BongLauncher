@@ -1,5 +1,7 @@
 # 봉봉리 Xaero 기록 1회 초기화
 
+> 더 이상 쓰지 않는다 (2026-12-21). 런처 설정 `distribution.mapResets` 와 `src/map-reset.cjs` 가 같은 일을 하고, 완료 표시도 같은 파일을 쓴다.
+
 런처가 `pack/mods/bong-map-reset-1.0.0.jar`를 동기화한다. NeoForge 클라이언트가 시작할 때 봉봉리 런처의 세션 경로가 맞는지 확인한다. 계정별로 나누지 않고 게임 폴더마다 한 번만 처리한다.
 
 - 대상은 `game/xaero/{minimap,world-map}/Multiplayer_bongbongli.kr`이다.

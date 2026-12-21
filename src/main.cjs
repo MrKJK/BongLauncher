@@ -1439,6 +1439,14 @@ async function launchGame() {
     const verification = await verifyFiles(manifest);
     if (!verification.valid) throw new Error(`서버 접속 차단: ${verification.problems.join(", ")}`);
     const optionsApplied = await applyGameOptions();
+    try {
+      const resets = await require("./map-reset.cjs").applyMapResets(
+        paths.game, config.distribution?.mapResets, account, (m) => appendLauncherLog("INFO", m));
+      if (resets.length) appendLauncherLog("INFO", `지도 초기화 적용: ${resets.join(", ")}`);
+    } catch (error) {
+      // 지도 초기화에 실패해도 게임은 켠다. 완료 표시가 없으니 다음 실행 때 다시 시도한다
+      appendLauncherLog("WARN", `지도 초기화 실패: ${error.message}`, error);
+    }
     sendProgress(
       optionsApplied ? "새 게임 설정을 한 번 적용했습니다." : "사용자 게임 설정을 유지합니다.",
       72
